@@ -75,8 +75,9 @@ Take $j$ electrons out of an antiferromagnetic insulator with a strong repulsion
 \footnotetext[1]{\raggedright Public chronology (UTC; \href{https://mathpreprints.org/DDDKB.NSDQW}{mathpreprints.org/DDDKB.NSDQW} and \href{https://github.com/david44hello/paper_round-hole-drops-hubbard-model/tree/main/timestamps}{timestamp proofs}):
 \begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
 \item \textbf{2026-12-24, 06:00 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25589816}{doi:10.5281/zenodo.25589816} (latest \href{https://doi.org/10.5281/zenodo.25589815}{25589815}) \textperiodcentered{} \href{https://github.com/david44hello/paper_round-hole-drops-hubbard-model/tree/v1}{GitHub v1}
+\item \textbf{2026-12-28, 13:35 UTC} --- v2: \href{https://github.com/david44hello/paper_round-hole-drops-hubbard-model/tree/v2}{GitHub v2}
 \end{itemize}}
-\footnotetext[2]{Lean formalization forthcoming.}
+\footnotetext[2]{\raggedright\urlstyle{same}\mathchardef\UrlBigBreakPenalty=10000 Lean source link (when available):\\\url{https://github.com/david44hello/paper_round-hole-drops-hubbard-model/tree/main/lean}}
 \setcounter{footnote}{2}
 
 
@@ -150,7 +151,7 @@ So $\kappa_dR^{-2}$ is the energy of one more hole in a large drop, after the tr
 
 \subsection{What the results do not say}
 \begin{enumerate}[label=(\alph*),leftmargin=2em]
-\item The numbers $R_0$ and $\varepsilon$ depend on $j$. We do not know what happens at a fixed $U$ if the number of holes goes to infinity. In \cite{V} it is shown for the model $H_{tJ}$ that most of the holes lie in large clusters then, but not that there is only one.
+\item The numbers $R_0$ and $\varepsilon$ depend on $j$, so the present paper does not settle what happens at a fixed $U$ as the number of holes goes to infinity; in \cite{V} it is shown for the model $H_{tJ}$ that most of the holes lie in large clusters then, but not that there is only one. In a subsequent paper \cite{O}, however, we prove for the two- and three-dimensional Hubbard model that at any fixed $U$ large enough for the desired accuracy, nearly all holes of a ground state gather in one nearly round, nearly evenly filled region for every large number of holes (and at small fixed densities this region is macroscopic), so the repulsion need not grow with the number of holes.
 \item The direction of the spins may turn in the drop. If it makes one turn over the diameter of the drop, this costs an energy of the order $j^{1-2/d}$, below the order resolved by our two-term asymptotic formula. We show only the following for the minimizers $F$ of \eqref{eq:energy}. For each fixed radius and accuracy, outside a set of centers in $\Omega_F$ whose measure is $o(j)$, the direction on the corresponding ball is close, in the local sense of Lemma~\ref{lem:good}, to a constant direction, see Lemmas~\ref{lem:excess} and \ref{lem:good} and the proof of Lemma~\ref{lem:uniform}. For small $j$ it is known on some tori that at $U=\infty$ two holes prefer a turning direction \cite{DW,Misaki}.
 \item We do not know the value of $\sigma_d$. A half space with Dirichlet conditions and a constant direction gives the bound
 \begin{equation}\label{eq:sigmaupper}
@@ -706,6 +707,7 @@ This work was done overwhelmingly by AI models, under author's supervision and s
 \bibitem{III} D. Goel, Splitting into two magnetic phases minimizes the Hubbard doping energy in two dimensions to leading order at strong repulsion and light doping, preprint, December 2026, doi:10.5281/zenodo.25584890.
 \bibitem{V} D. Goel, Strong repulsion gives the holes in the Hubbard model the energy of a liquid drop at every light doping, preprint, December 2026, doi:10.5281/zenodo.25587401.
 \bibitem{VI} D. Goel, Strong enough repulsion gathers any fixed number of holes in the Hubbard model into one connected ferromagnetic region, preprint, December 2026, doi:10.5281/zenodo.25587909.
+\bibitem{O} D. Goel, Nearly all holes in the lightly doped Hubbard model gather in one nearly round drop at every fixed strong repulsion $U$, preprint, December 2026, doi:10.5281/zenodo.25601415.
 \bibitem{Go} P. S. Goldbaum, Lower bound for the segregation energy in the Falicov--Kimball model, J. Phys. A \textbf{36} (2003), 2227--2234.
 \bibitem{La} S. Larson, Asymptotic shape optimization for Riesz means of the Dirichlet Laplacian over convex domains, J. Spectr. Theory \textbf{9} (2019), 857--895.
 \bibitem{Misaki} K. Misaki, Macroscopic spin reduction from two holes in the infinite-$U$ Hubbard model on the square torus, preprint, December 2026, Hexagon (hexagonmath.org) 2612.06523.

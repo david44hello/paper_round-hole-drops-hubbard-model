@@ -1,9 +1,8 @@
 # Strong Enough Repulsion Makes Large Drops of Holes Round in the Square and Cubic Hubbard Models
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v1` (2026-12-24)  
+**Version:** `v2` (2026-12-28)  
 **Permanent record:** https://mathpreprints.org/DDDKB.NSDQW  
-**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25589816  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25589815
 
 ## Abstract
@@ -22,11 +21,13 @@ Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_round-
 
 ## Contents
 
-- `paper/round_hole_drops_hubbard_model_v1.pdf`: the paper (v1, 21 pages).
-- `paper/round_hole_drops_hubbard_model_v1.tex`: its LaTeX source.
+- `paper/round_hole_drops_hubbard_model_v2.pdf`: the paper (v2, 21 pages).
+- `paper/round_hole_drops_hubbard_model_v2.tex`: its LaTeX source.
 - `lean/`: the Lean 4 formalization (see [`lean/README.md`](lean/README.md)).
 - `LICENSE`, `NOTICE`, `THIRD_PARTY/Apache-2.0.txt`: repository license, source/upstream notices, and prior-grant license text.
 - `SHA256SUMS`: checksums of the files.
+
+Earlier versions remain available at their tags.
 
 ## License
 
@@ -40,7 +41,7 @@ Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_round-
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
 - **`v1-lean`** — [`timestamps/v1-lean/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_round-hole-drops-hubbard-model/blob/main/timestamps/v1-lean/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1-lean/SHA256SUMS.txt`](https://github.com/david44hello/paper_round-hole-drops-hubbard-model/blob/main/timestamps/v1-lean/SHA256SUMS.txt) (1,735 files: lean/) | RFC 3161 (DigiCert): `2026-12-28 09:14:02 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2026-12-28 09:14 UTC`)
-- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-24 06:00:16 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981402** (`2026-12-24 06:27:04 UTC`)
+- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_round-hole-drops-hubbard-model/blob/main/timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_round-hole-drops-hubbard-model/blob/main/timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-24 06:00:16 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981402** (`2026-12-24 06:27:04 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 
